@@ -1,0 +1,28 @@
+C:\Users\USER\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.exe
+C:\Users\USER\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.deps.json
+C:\Users\USER\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.runtimeconfig.json
+C:\Users\USER\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.dll
+C:\Users\USER\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.pdb
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.AssemblyInfoInputs.cache
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.AssemblyInfo.cs
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.csproj.CoreCompileInputs.cache
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.dll
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\refint\EmployeeTimeSystem.dll
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.pdb
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.genruntimeconfig.cache
+C:\Users\USER\EmployeeTimeSystem\obj\Debug\net8.0\ref\EmployeeTimeSystem.dll
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.exe
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.deps.json
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.runtimeconfig.json
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.dll
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\bin\Debug\net8.0\EmployeeTimeSystem.pdb
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.AssemblyInfo.cs
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.dll
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\refint\EmployeeTimeSystem.dll
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.pdb
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\EmployeeTimeSystem.genruntimeconfig.cache
+C:\Users\USER\Documents\Mga act na ipapasa next week\EmployeeTimeSystem\obj\Debug\net8.0\ref\EmployeeTimeSystem.dll
